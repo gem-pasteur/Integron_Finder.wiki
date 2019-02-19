@@ -36,11 +36,11 @@
 8. upload the new release
      * on pypy: 
        ```
-       twine upload dist/intgeron_finder-x.x.x.tar.gz
+       twine upload dist/integron_finder-x.x.x.tar.gz
        ```
      * on pypytest:
       ```
-      twine upload --repository-url https://test.pypi.org/legacy/ dist/intgeron_finder-x.x.x.tar.gz
+      twine upload --repository-url https://test.pypi.org/legacy/ dist/integron_finder-x.x.x.tar.gz
       ```
 10. push the tag 
     ```
