@@ -34,8 +34,14 @@
    ```
 7. create the source distribution `python setup.py sdist`
 8. upload the new release
-     * on pypy: `twine upload dist/intgeron_finder-x.x.x.tar.gz`
-     * on pypytest: `twine upload --repository-url https://test.pypi.org/legacy/ dist/intgeron_finder-x.x.x.tar.gz`
+     * on pypy: 
+       ```
+       twine upload dist/intgeron_finder-x.x.x.tar.gz
+       ```
+     * on pypytest:
+      ```
+      twine upload --repository-url https://test.pypi.org/legacy/ dist/intgeron_finder-x.x.x.tar.gz
+      ```
 10. push the tag 
     ```
     git push origin <tag_name>
