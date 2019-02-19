@@ -24,6 +24,10 @@
    git commit -m "add singularity definition file for release X.X.X"
    ```
 5. fix docker file using the new release
+   ```
+   git add docker/Dockerfile
+   git commit -m "use release X.X.X in docker"
+   ```
 6. create a new tag
    ```
    git tag vX.X.X
