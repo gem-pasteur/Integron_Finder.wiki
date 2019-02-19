@@ -9,14 +9,20 @@
    ```
    git co -b branch_X.X.X
    ```
-2. bump version (in integron_finder.\_\_init\_\_.py)
+2. bump version 
+   * in integron_finder.\_\_init\_\_.py
+   * commit the file
 3. generate the doc (html and pdf)
    ```
    cd doc
    make html
    make latexpdf
    ```
-4. add new singularity file using the new release
+4. add new singularity file using the new release and add it to repos
+   ```
+   git add singularity/Singularity.X.X.X
+   git commit -m "add singularity definition file for release X.X.X"
+   ```
 5. fix docker file using the new release
 6. create a new tag
    ```
