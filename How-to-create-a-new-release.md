@@ -49,9 +49,9 @@
 11. build and push the docker image 
     ``` 
         cd docker
-        docker login --username=yourhubusername --email=youremail@company.com
-        docker build -t integron_finder:tagname .
-        docker push docker push gempasteur/integron_finder:tagname
+        docker login --username=yourhubusername
+        docker build -t gempasteur/integron_finder:tagname .
+        docker push gempasteur/integron_finder:tagname
     ```
 12 check if Singularity image is building
    https://www.singularity-hub.org/collections/1314
