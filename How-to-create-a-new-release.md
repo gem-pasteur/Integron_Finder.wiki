@@ -50,7 +50,7 @@
     ``` 
         cd docker
         docker login --username=yourhubusername
-        docker build -t gempasteur/integron_finder:tagname .
+        docker build -f Dockerfile.ext -t gempasteur/integron_finder:tagname .
         docker push gempasteur/integron_finder:tagname
     ```
 12 check if Singularity image is building
